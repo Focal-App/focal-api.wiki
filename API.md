@@ -22,7 +22,7 @@
 - [`GET` `/api/clients/:client_uuid/workflows`](https://github.com/Focal-App/focal-api/wiki/API#get-apiclientsclient_uuidworkflows)
 
 ### Tasks
-- [`PUT` `/api/tasks/:task_uuid`]()
+- [`PUT` `/api/tasks/:task_uuid`](https://github.com/Focal-App/focal-api/wiki/API#put-apitaskstask_uuid)
 
 
 ## `GET` `/api/users/:user_uuid/clients`
