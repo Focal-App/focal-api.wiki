@@ -13,8 +13,18 @@ export GOOGLE_CLIENT_ID="Get from Teammate"
 export GOOGLE_CLIENT_SECRET="Get from Teammate"
 export CLIENT_HOST=http://localhost:<client_port>
 ```
-6. Start Phoenix endpoint with `source .env` then `mix phx.server`
-7. Run tests `mix test`
+6. Start Phoenix endpoint
+```
+source .env
+mix phx.server
+```
+7. Run tests
+```
+source .env
+mix text
+```
+
+* See all routes `mix phx.routes`
 
 Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
 
