@@ -294,47 +294,6 @@ Updates a client
             "uuid":"e04fdcc3-9508-4a17-a916-53f6292e22c8",
             "workflow_name":"New Client Inquiry"
          },
-         {
-            "completed_tasks":0,
-            "incomplete_tasks":4,
-            "order":1,
-            "tasks":[
-               {
-                  "category":"Proposal & Retainer",
-                  "client_uuid":"9356119b-89f8-4843-b844-b7b8e6e75c7b",
-                  "event_uuid":null,
-                  "is_completed":false,
-                  "step":"Send Proposal",
-                  "uuid":"8976d6fb-f984-4001-9603-38420cd69cbd"
-               },
-               {
-                  "category":"Proposal & Retainer",
-                  "client_uuid":"9356119b-89f8-4843-b844-b7b8e6e75c7b",
-                  "event_uuid":null,
-                  "is_completed":false,
-                  "step":"Commit To Proposal",
-                  "uuid":"4a6916b6-dbd1-480f-a233-934c8e70e250"
-               },
-               {
-                  "category":"Proposal & Retainer",
-                  "client_uuid":"9356119b-89f8-4843-b844-b7b8e6e75c7b",
-                  "event_uuid":null,
-                  "is_completed":false,
-                  "step":"Receive Signed Proposal & Retainer",
-                  "uuid":"fb935588-dffd-44be-b7e0-39ad553bf23a"
-               },
-               {
-                  "category":"Proposal & Retainer",
-                  "client_uuid":"9356119b-89f8-4843-b844-b7b8e6e75c7b",
-                  "event_uuid":null,
-                  "is_completed":false,
-                  "step":"Receive Retainer Fee",
-                  "uuid":"0e90068c-4c76-48c7-ae15-3e9eb6ce0c9a"
-               }
-            ],
-            "uuid":"3d34ff23-39b3-478c-89ec-887800602284",
-            "workflow_name":"Proposal & Retainer"
-         }
       ]
    }
 }
