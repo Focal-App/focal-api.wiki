@@ -173,16 +173,16 @@ Creates new client
 {
    "contacts":[
       {
-         "first_name":"Tammy",
-         "last_name":"",
-         "email":"",
-         "phone_number":"",
-         "private_notes":"",
+         "first_name":"Natalie",
+         "last_name":null,
+         "email":null,
+         "phone_number":null,
+         "private_notes":null,
          "label":"Client",
-         "best_time_to_contact":""
+         "best_time_to_contact":null
       }
    ],
-   "private_notes":""
+   "private_notes":null
 }
 ```
 #### Response: 
@@ -193,7 +193,7 @@ Creates new client
          {
             "best_time_to_contact":null,
             "email":null,
-            "first_name":"Tammy",
+            "first_name":"Natalie",
             "label":"Client",
             "last_name":null,
             "phone_number":null,
@@ -213,18 +213,26 @@ Updates a client
 {
    "contacts":[
       {
-         "first_name":"Tammy",
-         "last_name":"Lee",
+         "first_name":"Natalie",
+         "last_name":null,
+         "email":null,
+         "phone_number":null,
          "label":"Client",
-         "uuid":"90e49431-ea90-4432-88e2-d0e286b21fbe"
+         "best_time_to_contact":null,
+         "uuid":"01123193-1f51-44a9-9e40-4acdc4eb8139"
       },
       {
-         "first_name":"Steven",
-         "last_name":"Wong",
-         "label":"Partner"
+         "first_name":"Tommy",
+         "last_name":null,
+         "email":null,
+         "phone_number":null,
+         "label":null,
+         "best_time_to_contact":null,
+         "uuid":null
       }
    ],
-   "uuid":"9356119b-89f8-4843-b844-b7b8e6e75c7b"
+   "private_notes":null,
+   "uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062"
 }
 ```
 #### Response: All related client data
@@ -432,3 +440,46 @@ Deletes a package
 ```javascript
 {"data":"Ok"}
 ```
+
+## `GET` `/api/events/:event_uuid`
+## `POST` `/api/packages/:package_uuid/events`
+Creates an event tied to a package
+#### Request Body
+```javascript
+{
+   "event_name":"Engagement",
+   "shoot_date":"2019-09-28T07:00:00.000Z",
+   "blog_link":null,
+   "gallery_link":null,
+   "notes":null,
+   "edit_image_deadline":null,
+   "shoot_time":null,
+   "shoot_location":null
+}
+```
+#### Response
+```javascript
+{
+   "data":[
+      {
+         "blog_link":null,
+         "client_uuid":"385ddfc1-285f-472e-846a-dc91855a0440",
+         "coordinator_name":null,
+         "edit_image_deadline":null,
+         "event_name":"Engagement",
+         "gallery_link":null,
+         "notes":null,
+         "package_uuid":"81555fe1-56b7-4a91-80aa-bbca8cfc7eb6",
+         "reception_location":null,
+         "shoot_date":"2019-09-28T07:00:00Z",
+         "shoot_location":null,
+         "shoot_time":null,
+         "uuid":"fe98d5fb-8a2f-4f72-aa33-9e13ef3ec84d",
+         "wedding_location":null
+      }
+   ]
+}
+```
+
+## `PUT` `/api/events/:event_uuid`
+## `DELETE` `/api/events/:event_uuid`
