@@ -19,10 +19,7 @@
 - [`DELETE` `/api/events/:event_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apieventsevent_uuid)
 
 ### Workflows
-- [`GET` `/api/workflows/:workflow_uuid`]()
-- [`POST` `/api/packages/:package_uuid/events`]()
-- [`PUT` `/api/events/:event_uuid`]()
-- [`DELETE` `/api/events/:event_uuid`]()
+- [`GET` `/api/clients/:client_uuid/workflows`]()
 
 ### Tasks
 - [`PUT` `/api/tasks/:task_uuid`]()
@@ -548,4 +545,80 @@ Deletes a package
 #### Response
 ```javascript
 {"data":"Ok"}
+```
+
+## `GET` `/api/clients/:client_uuid/workflows`
+Gets all workflows for a client
+#### Response
+```javascript
+{
+   "data":[
+      {
+         "completed_tasks":0,
+         "incomplete_tasks":2,
+         "order":0,
+         "tasks":[
+            {
+               "category":"New Client Inquiry",
+               "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+               "event_uuid":null,
+               "is_completed":false,
+               "step":"Request More Information",
+               "uuid":"936f4939-0a35-4947-9293-d5bed624ac77"
+            },
+            {
+               "category":"New Client Inquiry",
+               "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+               "event_uuid":null,
+               "is_completed":false,
+               "step":"Save Client Information",
+               "uuid":"f35d089d-f49d-4a14-a7d8-03bb10ce6f69"
+            }
+         ],
+         "uuid":"f7e94fd8-8df3-404c-bb9e-169eb9f9a338",
+         "workflow_name":"New Client Inquiry"
+      },
+      {
+         "completed_tasks":0,
+         "incomplete_tasks":4,
+         "order":1,
+         "tasks":[
+            {
+               "category":"Proposal & Retainer",
+               "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+               "event_uuid":null,
+               "is_completed":false,
+               "step":"Send Proposal",
+               "uuid":"ada2202e-03be-40ff-8f6b-01a844512fff"
+            },
+            {
+               "category":"Proposal & Retainer",
+               "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+               "event_uuid":null,
+               "is_completed":false,
+               "step":"Commit To Proposal",
+               "uuid":"4df63c0c-7420-40b1-b495-853b41760392"
+            },
+            {
+               "category":"Proposal & Retainer",
+               "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+               "event_uuid":null,
+               "is_completed":false,
+               "step":"Receive Signed Proposal & Retainer",
+               "uuid":"29ddc599-e089-458e-bee4-bbd2550c1bdf"
+            },
+            {
+               "category":"Proposal & Retainer",
+               "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+               "event_uuid":null,
+               "is_completed":false,
+               "step":"Receive Retainer Fee",
+               "uuid":"cb0bd1b6-8056-4be8-90c4-4637bcd910d3"
+            }
+         ],
+         "uuid":"0abc76bd-0950-4995-89e3-088e2169d6c3",
+         "workflow_name":"Proposal & Retainer"
+      },
+   ]
+}
 ```
