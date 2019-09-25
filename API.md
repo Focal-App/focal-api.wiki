@@ -12,6 +12,22 @@
 - [`PUT` `/api/packages/:package_uuid`](https://github.com/Focal-App/focal-api/wiki/API#put-apipackagespackage_uuid)
 - [`DELETE` `/api/packages/:package_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apipackagespackage_uuid)
 
+### Events
+- [`GET` `/api/events/:event_uuid`]()
+- [`POST` `/api/packages/:package_uuid/events`]()
+- [`PUT` `/api/events/:event_uuid`]()
+- [`DELETE` `/api/events/:event_uuid`]()
+
+### Workflows
+- [`GET` `/api/workflows/:workflow_uuid`]()
+- [`POST` `/api/packages/:package_uuid/events`]()
+- [`PUT` `/api/events/:event_uuid`]()
+- [`DELETE` `/api/events/:event_uuid`]()
+
+### Tasks
+- [`PUT` `/api/tasks/:task_uuid`]()
+
+
 ## `GET` `/api/users/:user_uuid/clients`
 Retrieves partial client data for all clients belonging to a user 	
 #### Response
