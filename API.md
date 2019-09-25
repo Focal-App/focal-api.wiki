@@ -1,7 +1,16 @@
 # Routes
-[`GET` `/api/users/:user_uuid/clients`](https://github.com/Focal-App/focal-api/wiki/API/_edit#get-apiusersuser_uuidclients)
-[`GET` `/api/users/:user_uuid/clients`]
+### Clients
+- [`GET` `/api/users/:user_uuid/clients`](https://github.com/Focal-App/focal-api/wiki/API/_edit#get-apiusersuser_uuidclients)
+- [`GET` `/api/clients/:client_uuid/data`](https://github.com/Focal-App/focal-api/wiki/API#get-apiclientsclient_uuiddata)
+- [`POST` `/api/clients`](https://github.com/Focal-App/focal-api/wiki/API#post-apiclients)
+- [`PUT` `/api/clients/:client_uuid`](https://github.com/Focal-App/focal-api/wiki/API#put-apiclientsclient_uuid)
+- [`DELETE` `/api/clients/:client_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apiclientsclient_uuid)
 
+### Packages
+- [`GET` `/api/packages/:package_uuid`]()
+- [`POST` `/api/clients/:client_uuid/packages`]()
+- [`PUT` `/api/packages/:package_uuid`]()
+- [`DELETE` `/api/packages/:package_uuid`]()
 
 ## `GET` `/api/users/:user_uuid/clients`
 Retrieves partial client data for all clients belonging to a user 	
@@ -311,6 +320,98 @@ Updates a client
 ```
 ## `DELETE` `/api/clients/:client_uuid`
 Deletes a client
+#### Response
+```javascript
+{"data":"Ok"}
+```
+
+## `GET` `/api/packages/:package_uuid`
+Retrieves a package
+#### Response: See POST package Response
+
+## `POST` `/api/clients/:client_uuid/packages`
+
+#### Request Body
+```javascript
+{
+   "package_name":"Wedding Classic",
+   "proposal_signed":false,
+   "package_price":150000,
+   "retainer_price":0,
+   "retainer_paid_amount":0,
+   "retainer_paid":false,
+   "discount_offered":0,
+   "balance_remaining":0,
+   "balance_received":false,
+   "wedding_included":false,
+   "engagement_included":false
+}
+```
+#### Response
+```javascript
+{
+   "data":{
+      "balance_received":false,
+      "balance_remaining":0,
+      "client_uuid":"9356119b-89f8-4843-b844-b7b8e6e75c7b",
+      "discount_offered":0,
+      "engagement_included":false,
+      "package_contents":null,
+      "package_name":"Wedding Classic",
+      "package_price":150000,
+      "proposal_signed":false,
+      "retainer_paid":false,
+      "retainer_paid_amount":0,
+      "retainer_price":0,
+      "uuid":"71ee1212-ac55-43e6-885e-ad46fe5844fe",
+      "wedding_included":false
+   }
+}
+```
+## `PUT` `/api/packages/:package_uuid`
+Updates a package
+#### Request Body
+```javascript
+{
+   "package_name":"Wedding Classic",
+   "proposal_signed":false,
+   "package_contents":"10 Hour photography session",
+   "package_price":150000,
+   "retainer_price":0,
+   "retainer_paid_amount":0,
+   "retainer_paid":false,
+   "discount_offered":0,
+   "balance_remaining":0,
+   "balance_received":false,
+   "uuid":"71ee1212-ac55-43e6-885e-ad46fe5844fe",
+   "wedding_included":false,
+   "engagement_included":false
+}
+```
+
+#### Response
+```javascript
+{
+   "data":{
+      "balance_received":false,
+      "balance_remaining":0,
+      "client_uuid":"9356119b-89f8-4843-b844-b7b8e6e75c7b",
+      "discount_offered":0,
+      "engagement_included":false,
+      "package_contents":"10 Hour photography session",
+      "package_name":"Wedding Classic",
+      "package_price":150000,
+      "proposal_signed":false,
+      "retainer_paid":false,
+      "retainer_paid_amount":0,
+      "retainer_price":0,
+      "uuid":"71ee1212-ac55-43e6-885e-ad46fe5844fe",
+      "wedding_included":false
+   }
+}
+```
+## `DELETE` `/api/packages/:package_uuid`
+Deletes a package
 #### Response
 ```javascript
 {"data":"Ok"}
