@@ -13,10 +13,10 @@
 - [`DELETE` `/api/packages/:package_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apipackagespackage_uuid)
 
 ### Events
-- [`GET` `/api/events/:event_uuid`]()
-- [`POST` `/api/packages/:package_uuid/events`]()
-- [`PUT` `/api/events/:event_uuid`]()
-- [`DELETE` `/api/events/:event_uuid`]()
+- [`GET` `/api/events/:event_uuid`](https://github.com/Focal-App/focal-api/wiki/API#get-apieventsevent_uuid)
+- [`POST` `/api/packages/:package_uuid/events`](https://github.com/Focal-App/focal-api/wiki/API#post-apipackagespackage_uuidevents)
+- [`PUT` `/api/events/:event_uuid`](https://github.com/Focal-App/focal-api/wiki/API#put-apieventsevent_uuid)
+- [`DELETE` `/api/events/:event_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apieventsevent_uuid)
 
 ### Workflows
 - [`GET` `/api/workflows/:workflow_uuid`]()
