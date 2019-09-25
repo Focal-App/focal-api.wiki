@@ -7,10 +7,10 @@
 - [`DELETE` `/api/clients/:client_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apiclientsclient_uuid)
 
 ### Packages
-- [`GET` `/api/packages/:package_uuid`]()
-- [`POST` `/api/clients/:client_uuid/packages`]()
-- [`PUT` `/api/packages/:package_uuid`]()
-- [`DELETE` `/api/packages/:package_uuid`]()
+- [`GET` `/api/packages/:package_uuid`](https://github.com/Focal-App/focal-api/wiki/API#get-apipackagespackage_uuid)
+- [`POST` `/api/clients/:client_uuid/packages`](https://github.com/Focal-App/focal-api/wiki/API#post-apiclientsclient_uuidpackages)
+- [`PUT` `/api/packages/:package_uuid`](https://github.com/Focal-App/focal-api/wiki/API#put-apipackagespackage_uuid)
+- [`DELETE` `/api/packages/:package_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apipackagespackage_uuid)
 
 ## `GET` `/api/users/:user_uuid/clients`
 Retrieves partial client data for all clients belonging to a user 	
