@@ -19,7 +19,7 @@
 - [`DELETE` `/api/events/:event_uuid`](https://github.com/Focal-App/focal-api/wiki/API#delete-apieventsevent_uuid)
 
 ### Workflows
-- [`GET` `/api/clients/:client_uuid/workflows`]()
+- [`GET` `/api/clients/:client_uuid/workflows`](https://github.com/Focal-App/focal-api/wiki/API#get-apiclientsclient_uuidworkflows)
 
 ### Tasks
 - [`PUT` `/api/tasks/:task_uuid`]()
@@ -620,5 +620,29 @@ Gets all workflows for a client
          "workflow_name":"Proposal & Retainer"
       },
    ]
+}
+```
+## `PUT` `/api/tasks/:task_uuid`
+Update Task
+#### Request Body
+```javascript
+{
+   "category":"New Client Inquiry",
+   "is_completed":true,
+   "step":"Request More Information",
+   "uuid":"936f4939-0a35-4947-9293-d5bed624ac77"
+}
+```
+#### Response
+```javascript
+{
+   "data":{
+      "category":"New Client Inquiry",
+      "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+      "event_uuid":null,
+      "is_completed":true,
+      "step":"Request More Information",
+      "uuid":"936f4939-0a35-4947-9293-d5bed624ac77"
+   }
 }
 ```
