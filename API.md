@@ -214,19 +214,19 @@ Updates a client
    "contacts":[
       {
          "first_name":"Natalie",
-         "last_name":null,
+         "last_name":"Lee",
          "email":null,
          "phone_number":null,
-         "label":"Client",
+         "label":"Bride",
          "best_time_to_contact":null,
          "uuid":"01123193-1f51-44a9-9e40-4acdc4eb8139"
       },
       {
          "first_name":"Tommy",
-         "last_name":null,
+         "last_name":Wong,
          "email":null,
          "phone_number":null,
-         "label":null,
+         "label":"Partner",
          "best_time_to_contact":null,
          "uuid":null
       }
@@ -243,7 +243,7 @@ Updates a client
          {
             "best_time_to_contact":null,
             "email":null,
-            "first_name":"Tammy",
+            "first_name":"Natalie",
             "label":"Client",
             "last_name":"Lee",
             "phone_number":null,
@@ -252,7 +252,7 @@ Updates a client
          {
             "best_time_to_contact":null,
             "email":null,
-            "first_name":"Steven",
+            "first_name":"Tommy",
             "label":"Partner",
             "last_name":"Wong",
             "phone_number":null,
@@ -442,6 +442,28 @@ Deletes a package
 ```
 
 ## `GET` `/api/events/:event_uuid`
+Gets a single event
+#### Response
+```javascript
+{
+   "data": {
+         "blog_link":null,
+         "client_uuid":"385ddfc1-285f-472e-846a-dc91855a0440",
+         "coordinator_name":null,
+         "edit_image_deadline":null,
+         "event_name":"Engagement",
+         "gallery_link":null,
+         "notes":null,
+         "package_uuid":"81555fe1-56b7-4a91-80aa-bbca8cfc7eb6",
+         "reception_location":null,
+         "shoot_date":"2019-09-28T07:00:00Z",
+         "shoot_location":null,
+         "shoot_time":null,
+         "uuid":"fe98d5fb-8a2f-4f72-aa33-9e13ef3ec84d",
+         "wedding_location":null
+      }
+}
+```
 ## `POST` `/api/packages/:package_uuid/events`
 Creates an event tied to a package
 #### Request Body
@@ -457,7 +479,7 @@ Creates an event tied to a package
    "shoot_location":null
 }
 ```
-#### Response
+#### Response: Index of events by package
 ```javascript
 {
    "data":[
@@ -482,4 +504,48 @@ Creates an event tied to a package
 ```
 
 ## `PUT` `/api/events/:event_uuid`
+Updates an event
+#### Request Body
+```javascript
+{
+   "event_name":"Engagement",
+   "package_uuid":"9397de99-32af-4692-b576-16630bb8d0dd",
+   "shoot_date":"2019-10-31T07:00:00.000Z",
+   "uuid":"8f05363a-d915-4c21-8a84-1008ca2d0cd6",
+   "blog_link":null,
+   "gallery_link":null,
+   "notes":null,
+   "edit_image_deadline":null,
+   "shoot_time":"8AM - 11PM",
+   "shoot_location":"encino"
+}
+```
+#### Response: Index of events by package
+```javascript
+{
+   "data":[
+      {
+         "blog_link":null,
+         "client_uuid":"63fd5ba3-fb45-47a4-8a80-a637cd150062",
+         "coordinator_name":null,
+         "edit_image_deadline":null,
+         "event_name":"Engagement",
+         "gallery_link":null,
+         "notes":null,
+         "package_uuid":"9397de99-32af-4692-b576-16630bb8d0dd",
+         "reception_location":null,
+         "shoot_date":"2019-10-31T07:00:00Z",
+         "shoot_location":"encino",
+         "shoot_time":"8AM - 11PM",
+         "uuid":"8f05363a-d915-4c21-8a84-1008ca2d0cd6",
+         "wedding_location":null
+      }
+   ]
+}
+```
 ## `DELETE` `/api/events/:event_uuid`
+Deletes a package
+#### Response
+```javascript
+{"data":"Ok"}
+```
