@@ -24,7 +24,7 @@ source .env
 mix text
 ```
 
-8. Optional - See all routes `mix phx.routes`
+8. Optional - See all routes `mix phx.routes`. Note that all routes are authenticated except for `/api/users`, which I purposely left public for demonstration purposes.
 
 Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
 
